@@ -5,20 +5,20 @@
 ## 今日日报
 
 
-> 自动生成于 2026-11-28 12:42 (北京时间)
+> 自动生成于 2026-11-29 11:42 (北京时间)
 
 ## IT之家
 
-1. [马斯克：Grok Bot 的目标是让你可以构建整个公司](https://www.ithome.com/1/033/827.htm)
-2. [“iPod 之父”法德尔：OpenAI 曾邀乔纳森 · 艾维打造实体 AI 设备，因为苹果永远不会提供数据](https://www.ithome.com/1/033/824.htm)
-3. [Galaxy S27 系列手机专享，三星 One UI 9.5 Beta 曝光 36 项 AI 新功能](https://www.ithome.com/1/033/822.htm)
-4. [影石 Ace Pro 3 被曝采用 1/1.1 英寸方形传感器、双 OLED 屏、2250mAh 电池，12 月 1 日发布](https://www.ithome.com/1/033/821.htm)
-5. [三星 One UI 9.5 酝酿贴心功能：手机忘记充电，系统会提醒你](https://www.ithome.com/1/033/820.htm)
-6. [迈从 Ace 68 GT 绯刃银版开售：全铝 16K 磁轴，到手价 881.18 元](https://www.ithome.com/1/033/819.htm)
-7. [“GTA 6 终于来了”：微软 GitHub 力挺 PS5 转 PC 工具惹争议，官方火速删除推文](https://www.ithome.com/1/033/818.htm)
-8. [歼-35A 飞抵珠海将首次以真机形式进馆展出，12 月 7 日航展开幕](https://www.ithome.com/1/033/817.htm)
-9. [广汽弹匣电池 3.0 亮相广州车展：底部防护 2000J、手榴弹爆破不起火](https://www.ithome.com/1/033/815.htm)
-10. [CounterPoint：京东方若合并维信诺，AMOLED 面板份额将位列第二仅次三星显示](https://www.ithome.com/1/033/811.htm)
+1. [爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划](https://www.ithome.com/1/034/076.htm)
+2. [零跑 D19 整装集结，官宣将执行神舟二十三返回搜救保障任务](https://www.ithome.com/1/034/074.htm)
+3. [南极海冰面积四周锐减 50 万平方英里，创历史新低](https://www.ithome.com/1/034/073.htm)
+4. [6 款充电宝存在安全隐患，品胜主动召回近 1.2 万个 PISEN 牌移动电源](https://www.ithome.com/1/034/072.htm)
+5. [科学家研发月壤气凝胶，有望用于月球基地保温隔热](https://www.ithome.com/1/034/071.htm)
+6. [重返中国市场！《愤怒的小鸟：经典归来》上架苹果 App Store，预计 12 月 30 日推出](https://www.ithome.com/1/034/070.htm)
+7. [未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心](https://www.ithome.com/1/034/069.htm)
+8. [Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰](https://www.ithome.com/1/034/067.htm)
+9. [现代汽车高管：力争三年内尽可能缩小与中国车企的成本差距](https://www.ithome.com/1/034/066.htm)
+10. [“武祖”接棒“炎帝”：国漫《武动乾坤》第七季今日首播，三集连发](https://www.ithome.com/1/034/065.htm)
 
 ## 少数派
 
@@ -35,29 +35,29 @@
 
 ## 爱范儿
 
-1. [24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展](https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign)
-2. [9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展](https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign)
-3. [从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展](https://www.ifanr.com/1695948?utm_source=rss&utm_medium=rss&utm_campaign)
-4. [启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展](https://www.ifanr.com/1695936?utm_source=rss&utm_medium=rss&utm_campaign)
-5. [捷途纵横 R700 发布：华为乾崑智驾配大梁，家用硬派两手抓｜广州车展](https://www.ifanr.com/1695926?utm_source=rss&utm_medium=rss&utm_campaign)
-6. [43.99 万元，只有一个配置，岚图泰山纯电版带来了三腔空悬｜广州车展](https://www.ifanr.com/1695915?utm_source=rss&utm_medium=rss&utm_campaign)
-7. [限时 11.99 万元起，日产 NX7 标配宁德时代电池，还有Momenta 智驾｜广州车展](https://www.ifanr.com/1695904?utm_source=rss&utm_medium=rss&utm_campaign)
-8. [Agent 上车元年，支付宝造了一个行动座舱](https://www.ifanr.com/1695888?utm_source=rss&utm_medium=rss&utm_campaign)
-9. [阿维塔 T09 中国首秀，这是一辆可以在四座和六座之间切换的旗舰 SUV丨广州车展](https://www.ifanr.com/1695875?utm_source=rss&utm_medium=rss&utm_campaign)
-10. [Claude Opus 5.6 做出了史上最牛的 PPT，直接杀死比赛？](https://www.ifanr.com/1695831?utm_source=rss&utm_medium=rss&utm_campaign)
+1. [24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展](https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign)
+2. [在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展](https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign)
+3. [对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展](https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign)
+4. [德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展](https://www.ifanr.com/1696001?utm_source=rss&utm_medium=rss&utm_campaign)
+5. [24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展](https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign)
+6. [9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展](https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign)
+7. [从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展](https://www.ifanr.com/1695948?utm_source=rss&utm_medium=rss&utm_campaign)
+8. [启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展](https://www.ifanr.com/1695936?utm_source=rss&utm_medium=rss&utm_campaign)
+9. [捷途纵横 R700 发布：华为乾崑智驾配大梁，家用硬派两手抓｜广州车展](https://www.ifanr.com/1695926?utm_source=rss&utm_medium=rss&utm_campaign)
+10. [43.99 万元，只有一个配置，岚图泰山纯电版带来了三腔空悬｜广州车展](https://www.ifanr.com/1695915?utm_source=rss&utm_medium=rss&utm_campaign)
 
 ## 钛媒体
 
-1. [AI服务器卖爆了，但卖服务器的不赚钱了：股价跌一半，市场在清算什么](https://www.tmtpost.com/8221273.html)
-2. [《复联5》要来救市了](https://www.tmtpost.com/8221005.html)
-3. [“争议”总经理上任176天“闪辞”，水井坊6年已换8帅](https://www.tmtpost.com/8221007.html)
-4. [OpenAI 和 Anthropic 在招什么样的营销人才？](https://www.tmtpost.com/8221003.html)
-5. [半年亏5亿、自有品牌销售占3.6%，大润发凭什么留住顾客？](https://www.tmtpost.com/8220992.html)
-6. [港交所科技100指数大换血：六进七出，中国科技资产正在重新定价](https://www.tmtpost.com/8220989.html)
-7. [客户不买单，具身智能的“第一”还值几个钱？](https://www.tmtpost.com/8220898.html)
-8. [从2026广州车展，看汽车产业链的权力位移](https://www.tmtpost.com/8220706.html)
-9. [先别急着让宿华表演“黄仁勋回宫”](https://www.tmtpost.com/8220747.html)
-10. [中国客车出海，遇到了比关税更复杂的壁垒](https://www.tmtpost.com/8220984.html)
+1. [谁是窃密者？OpenAI正面硬刚苹果，引爆AI主权暗战](https://www.tmtpost.com/8221662.html)
+2. [当秒回消息成为一种职场表演](https://www.tmtpost.com/8221514.html)
+3. [2026年三季度私募基金评级——债券型基金管理能力明显提升](https://www.tmtpost.com/8221747.html)
+4. [营收增长与PS变化：A股一级行业五年估值位移的经济含义](https://www.tmtpost.com/8221742.html)
+5. [有多少“924”可以重来｜财经峰评](https://www.tmtpost.com/8221734.html)
+6. [过去五年A股一级行业市销率（PS）估值的变化趋势与周期规律](https://www.tmtpost.com/8221731.html)
+7. [价值判断：涨停板的投资机会和风险提示（11月27日）｜上市公司观察](https://www.tmtpost.com/8221720.html)
+8. [Anthropic上市历险记 ——一场AI资产的公开定价实验](https://www.tmtpost.com/8221701.html)
+9. [Edge AI Daily 早报（11月29日）](https://www.tmtpost.com/8221674.html)
+10. [美团每年砸百亿做AI，王兴不想只做外卖生意](https://www.tmtpost.com/8220970.html)
 
 ## 雷锋网
 
@@ -74,47 +74,47 @@
 
 ## V2EX 热议
 
-1. [为何新出的手机完全不支持 tf 卡了？](https://www.v2ex.com/t/1260288) 「程序员」 — 💬 99
-2. [新用户黑五 Google AI Pro 优惠](https://www.v2ex.com/t/1260358) 「Google」 — 💬 54
-3. [公司每个月只交 299 元公积金，剩下的都是我自己补的，一审法院却说这事不归法院管？](https://www.v2ex.com/t/1260356) 「职场话题」 — 💬 51
-4. [卧槽了，真的是一阳改三观？](https://www.v2ex.com/t/1260303) 「投资」 — 💬 44
-5. [有没有已经“退休”的哥们，讲讲你们每天都干些什么？](https://www.v2ex.com/t/1260294) 「生活」 — 💬 43
-6. [建议大家理性上车年付的 AI 订阅](https://www.v2ex.com/t/1260372) 「程序员」 — 💬 40
+1. [Antigravity 被封号了](https://www.v2ex.com/t/1260571) 「程序员」 — 💬 58
+2. [指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法](https://www.v2ex.com/t/1260584) 「程序员」 — 💬 34
+3. [买了 gemini pro 年会员，我后悔了。](https://www.v2ex.com/t/1260623) 「程序员」 — 💬 30
+4. [作为一名普通程序员，好像看不到未来了](https://www.v2ex.com/t/1260547) 「职场话题」 — 💬 28
+5. [办公室头顶装摄像头怎么摸鱼](https://www.v2ex.com/t/1260560) 「职场话题」 — 💬 22
+6. [我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版](https://www.v2ex.com/t/1260659) 「Google」 — 💬 20
 
 ## Hacker News
 
-1. [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
-2. [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/)
-3. [Woman evicted after landlord's AI assistant told her she could delay rent](https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai)
-4. [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
-5. [Tabernetes: A Kubernetes cluster whose nodes are browser tabs](https://tabernet.es/)
-6. [Source Control from Hell](https://frantic.im/git/)
-7. [9/UX: a Macintosh-inspired desktop for 9front](https://progrium.github.io/9ux/)
-8. [SessionGraph: Visualize all your coding agent sessions in one interactive graph](https://sessiongraph.ai/)
+1. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
+2. [Cryptography Incident Review Group](https://cirg.org/)
+3. [Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
+4. [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
+5. [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
+6. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+7. [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
+8. [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
 
 ## TechCrunch
 
-1. [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
-2. [Is Alice Huang a spy or not?](https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/)
-3. [X finally gets parental controls after 20 years](https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/)
-4. [A month with the iPhone Duo has changed how I use my phone](https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/)
-5. [Grand Theft Auto VI proves why efficiency isn’t a virtue](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/)
+1. [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
+2. [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+3. [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
+4. [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
+5. [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
 
 ## The Verge
 
-1. [The M5 MacBook Air just got its biggest discount since Apple raised the price](https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale)
-2. [The absolute best Black Friday deals you can still get](https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas)
-3. [We found 60-odd Black Friday deals we love for $100 or less](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026)
-4. [This purple electric Chinese minivan can go up to 559 miles on a charge](https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge)
-5. [The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear](https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026)
+1. [Almost every great Black Friday deal is still available](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
+2. [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale)
+3. [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday)
+4. [People are pissed about Shrek 5’s new look](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look)
+5. [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale)
 
 ## Ars Technica
 
-1. [The best Black Friday deals Ars could find](https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/)
-2. [Intel faced a choice: Give Trump 10% or face the consequences](https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/)
-3. [Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026](https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/)
-4. [Volvo's big batteries: We drive its updated 2028 plug-in hybrids](https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/)
-5. [Ford unveils the GT41 as it hopes to win Le Mans again](https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/)
+1. [2026 Kindle Paperwhite review: Page-turn buttons are back, for a price](https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/)
+2. [The best Black Friday deals Ars could find](https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/)
+3. [Intel faced a choice: Give Trump 10% or face the consequences](https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/)
+4. [Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026](https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/)
+5. [Volvo's big batteries: We drive its updated 2028 plug-in hybrids](https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/)
 
 ## GitHub Blog
 
@@ -129,6 +129,7 @@
 
 ## 历史归档
 
+- [2026-11-29](reports/2026-11-29.md)
 - [2026-11-28](reports/2026-11-28.md)
 - [2026-11-27](reports/2026-11-27.md)
 - [2026-11-26](reports/2026-11-26.md)
@@ -158,7 +159,6 @@
 - [2026-11-02](reports/2026-11-02.md)
 - [2026-11-01](reports/2026-11-01.md)
 - [2026-10-31](reports/2026-10-31.md)
-- [2026-10-30](reports/2026-10-30.md)
 
 ## 快速开始
 

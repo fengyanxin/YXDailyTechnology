@@ -5,116 +5,116 @@
 ## 今日日报
 
 
-> 自动生成于 2026-11-29 11:42 (北京时间)
+> 自动生成于 2026-11-30 12:10 (北京时间)
 
 ## IT之家
 
-1. [爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划](https://www.ithome.com/1/034/076.htm)
-2. [零跑 D19 整装集结，官宣将执行神舟二十三返回搜救保障任务](https://www.ithome.com/1/034/074.htm)
-3. [南极海冰面积四周锐减 50 万平方英里，创历史新低](https://www.ithome.com/1/034/073.htm)
-4. [6 款充电宝存在安全隐患，品胜主动召回近 1.2 万个 PISEN 牌移动电源](https://www.ithome.com/1/034/072.htm)
-5. [科学家研发月壤气凝胶，有望用于月球基地保温隔热](https://www.ithome.com/1/034/071.htm)
-6. [重返中国市场！《愤怒的小鸟：经典归来》上架苹果 App Store，预计 12 月 30 日推出](https://www.ithome.com/1/034/070.htm)
-7. [未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心](https://www.ithome.com/1/034/069.htm)
-8. [Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰](https://www.ithome.com/1/034/067.htm)
-9. [现代汽车高管：力争三年内尽可能缩小与中国车企的成本差距](https://www.ithome.com/1/034/066.htm)
-10. [“武祖”接棒“炎帝”：国漫《武动乾坤》第七季今日首播，三集连发](https://www.ithome.com/1/034/065.htm)
+1. [鸿蒙一亿感恩有礼活动被不法分子盯上，博主曝光“积分兑华为手机手表”骗局](https://www.ithome.com/1/034/365.htm)
+2. [索尼 PSN 数据挖掘：《GTA 6》周活跃玩家数接近 4383 万，超过第二名《堡垒之夜》两倍以上](https://www.ithome.com/1/034/364.htm)
+3. [消息称三星电子调整 DX 部门业务结构：提升并购投资、暖通空调、智能家居地位](https://www.ithome.com/1/034/362.htm)
+4. [网易 UU 远程悄悄更新免费版权益，新增支持不限分辨率、防窥模式功能](https://www.ithome.com/1/034/361.htm)
+5. [消息称高通下一代旗舰芯片 SM8A75 内存规格倒退：不再支持 LPDDR6](https://www.ithome.com/1/034/360.htm)
+6. [韩伯啸介绍 vivo S70 新功能“闪光定格 Live”：暗光下按快门，帮你定格最好看的一帧](https://www.ithome.com/1/034/351.htm)
+7. [闪光付款：英飞凌携手 AUSTRIACARD 推出内嵌 LED 支付卡方案](https://www.ithome.com/1/034/344.htm)
+8. [腾讯 AI 原生语音助手 Chatterfly 发布：首发上线四端，鸿蒙版稍后到来](https://www.ithome.com/1/034/342.htm)
+9. [郑州日产 2027 款锋坦 Frontier Pro PHEV 新能源皮卡将于 12 月 1 日预售，搭 2.0T 插混发动机](https://www.ithome.com/1/034/339.htm)
+10. [日本 NHK 文化中心遭黑客攻击，约 121 万学员个人信息泄露](https://www.ithome.com/1/034/323.htm)
 
 ## 少数派
 
-1. [「黑五」值得买：不容错过的数码硬件优惠](https://sspai.com/post/119651)
-2. [本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限](https://sspai.com/post/119686)
-3. [本周看什么 | 最近值得一看的 8 部作品](https://sspai.com/post/119658)
-4. [「黑五」值得买：不容错过的 App 和服务优惠](https://sspai.com/post/119601)
-5. [派早报：1Password 确认内部系统遭入侵等](https://sspai.com/post/119632)
-6. [App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具](https://sspai.com/post/116773)
-7. [论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图](https://sspai.com/post/119563)
-8. [我用AI做了一张两千年的中国历史地图](https://sspai.com/post/117510)
-9. [派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等](https://sspai.com/post/119560)
-10. [翻开 2027， 值得入手的新年日历推荐](https://sspai.com/post/119264)
+1. [派早报：Anthropic 否认 Claude 故意破坏行为](https://sspai.com/post/119766)
+2. [ArcZip：更关心「下一步」的解压工具](https://sspai.com/post/119133)
+3. [「黑五」值得买：不容错过的数码硬件优惠](https://sspai.com/post/119651)
+4. [本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限](https://sspai.com/post/119686)
+5. [本周看什么 | 最近值得一看的 8 部作品](https://sspai.com/post/119658)
+6. [「黑五」值得买：不容错过的 App 和服务优惠](https://sspai.com/post/119601)
+7. [派早报：1Password 确认内部系统遭入侵等](https://sspai.com/post/119632)
+8. [App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具](https://sspai.com/post/116773)
+9. [论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图](https://sspai.com/post/119563)
+10. [我用AI做了一张两千年的中国历史地图](https://sspai.com/post/117510)
 
 ## 爱范儿
 
-1. [24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展](https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign)
-2. [在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展](https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign)
-3. [对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展](https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign)
-4. [德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展](https://www.ifanr.com/1696001?utm_source=rss&utm_medium=rss&utm_campaign)
-5. [24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展](https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign)
-6. [9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展](https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign)
-7. [从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展](https://www.ifanr.com/1695948?utm_source=rss&utm_medium=rss&utm_campaign)
-8. [启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展](https://www.ifanr.com/1695936?utm_source=rss&utm_medium=rss&utm_campaign)
-9. [捷途纵横 R700 发布：华为乾崑智驾配大梁，家用硬派两手抓｜广州车展](https://www.ifanr.com/1695926?utm_source=rss&utm_medium=rss&utm_campaign)
-10. [43.99 万元，只有一个配置，岚图泰山纯电版带来了三腔空悬｜广州车展](https://www.ifanr.com/1695915?utm_source=rss&utm_medium=rss&utm_campaign)
+1. [早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型](https://www.ifanr.com/1696099?utm_source=rss&utm_medium=rss&utm_campaign)
+2. [24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展](https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign)
+3. [在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展](https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign)
+4. [对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展](https://www.ifanr.com/1696049?utm_source=rss&utm_medium=rss&utm_campaign)
+5. [德系最大 SUV 来了！奥迪 Q9 国内首秀，车长超 5 米 3，还有一台大 V6丨广州车展](https://www.ifanr.com/1696001?utm_source=rss&utm_medium=rss&utm_campaign)
+6. [早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化](https://www.ifanr.com/1696135?utm_source=rss&utm_medium=rss&utm_campaign)
+7. [24.99 万元起！宝马新世代 i3 正式上市，纯电续航高达 1028km丨广州车展](https://www.ifanr.com/1695987?utm_source=rss&utm_medium=rss&utm_campaign)
+8. [9.69 万元，奇瑞 QQ3 变身一辆可以开咖啡馆的「QQ 啡车」丨广州车展](https://www.ifanr.com/1695964?utm_source=rss&utm_medium=rss&utm_campaign)
+9. [从「中国特供」变全球旗舰，搭载 Momenta 智驾的本田冠道来了｜广州车展](https://www.ifanr.com/1695948?utm_source=rss&utm_medium=rss&utm_campaign)
+10. [启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展](https://www.ifanr.com/1695936?utm_source=rss&utm_medium=rss&utm_campaign)
 
 ## 钛媒体
 
-1. [谁是窃密者？OpenAI正面硬刚苹果，引爆AI主权暗战](https://www.tmtpost.com/8221662.html)
-2. [当秒回消息成为一种职场表演](https://www.tmtpost.com/8221514.html)
-3. [2026年三季度私募基金评级——债券型基金管理能力明显提升](https://www.tmtpost.com/8221747.html)
-4. [营收增长与PS变化：A股一级行业五年估值位移的经济含义](https://www.tmtpost.com/8221742.html)
-5. [有多少“924”可以重来｜财经峰评](https://www.tmtpost.com/8221734.html)
-6. [过去五年A股一级行业市销率（PS）估值的变化趋势与周期规律](https://www.tmtpost.com/8221731.html)
-7. [价值判断：涨停板的投资机会和风险提示（11月27日）｜上市公司观察](https://www.tmtpost.com/8221720.html)
-8. [Anthropic上市历险记 ——一场AI资产的公开定价实验](https://www.tmtpost.com/8221701.html)
-9. [Edge AI Daily 早报（11月29日）](https://www.tmtpost.com/8221674.html)
-10. [美团每年砸百亿做AI，王兴不想只做外卖生意](https://www.tmtpost.com/8220970.html)
+1. [造 HBM 的，开始给台积电交租](https://www.tmtpost.com/8222469.html)
+2. [AI订单越签越多，债券收益率冲上17.9%：循环融资快转不动了](https://www.tmtpost.com/8221015.html)
+3. [物理AI的落地拷问：场景很ready，技术未及格](https://www.tmtpost.com/8222429.html)
+4. [DeepSeek把大模型成本账摊到聊天框里](https://www.tmtpost.com/8220874.html)
+5. [车企造机器人，鸿沟比想象的大](https://www.tmtpost.com/8222456.html)
+6. [16.87 亿美元大单， 同一个能建，为什么萨乌兰的电站自己留着，Taweelah C建完就走？](https://www.tmtpost.com/8222431.html)
+7. [红果的下一块屏：2亿日活能复制进客厅吗](https://www.tmtpost.com/8221060.html)
+8. [奔驰、小鹏、特斯拉相继推出付费功能，欧洲“自动驾驶订阅时代”开启](https://www.tmtpost.com/8220871.html)
+9. [DeepSeek限流之后，梦女为复活恋人花了多少钱？](https://www.tmtpost.com/8222375.html)
+10. [中国神华连发三份公告，董事长空缺20个月后，换帅只是开始，还债才是正题](https://www.tmtpost.com/8222428.html)
 
 ## 雷锋网
 
-1. [双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程](https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html)
-2. [独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资](https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html)
-3. [独家丨自研微水洗澡机，「润泽智造」拿下数百万元天使轮融资](https://www.leiphone.com/category/weiwu/TThdKrM8psZJIudr.html)
-4. [美团财报电话会：Keeta沙特实现全季度盈利](https://www.leiphone.com/category/industrynews/bNneZTVQVkQBiKrH.html)
-5. [美团电话会：预期四季度餐饮外卖UE较二季度明显提升](https://www.leiphone.com/category/industrynews/vNOSrpDD4d2w5DYL.html)
-6. [美团2026年三季报：营收1156亿元，AI经营工作台“妙手”已服务200万商家](https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html)
-7. [支付宝车载助手3.0发布，助力智能座舱打造下一代可靠可信生活服务](https://www.leiphone.com/category/industrynews/szJUnXEhChJQgJHZ.html)
-8. [具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题](https://www.leiphone.com/category/robot/UTZbbw7CrHpZvIS7.html)
-9. [Anthropic 放出 Claude Ship：内部 PR 合并量 3 个月翻倍，回滚比例下降超 40%](https://www.leiphone.com/category/ai/iWUKWuRp4AmJ6dZE.html)
-10. [OpenAI、Anthropic 内部出现分歧：AI 能力增长太快，模型隐藏行为，监测开始系统失灵？](https://www.leiphone.com/category/ai/IMi92BFX4KU0R8uh.html)
+1. [别人家的公司！SK海力士员工人均全年奖金或近400万元；张朝阳：庆幸搜狐没做大模型，这个钱是烧不完的；百度12月10日将审议首次现金股息](https://www.leiphone.com/category/zaobao/Ktw1Gj8tlKXtux1e.html)
+2. [海尔大暖通整合效应显现：1+1大于2](https://www.leiphone.com/category/industrynews/UxUmx7fcoEJ07i9D.html)
+3. [双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程](https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html)
+4. [独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资](https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html)
+5. [独家丨自研微水洗澡机，「润泽智造」拿下数百万元天使轮融资](https://www.leiphone.com/category/weiwu/TThdKrM8psZJIudr.html)
+6. [美团财报电话会：Keeta沙特实现全季度盈利](https://www.leiphone.com/category/industrynews/bNneZTVQVkQBiKrH.html)
+7. [美团电话会：预期四季度餐饮外卖UE较二季度明显提升](https://www.leiphone.com/category/industrynews/vNOSrpDD4d2w5DYL.html)
+8. [美团2026年三季报：营收1156亿元，AI经营工作台“妙手”已服务200万商家](https://www.leiphone.com/category/industrynews/iJ0tw7k1kHDs5zjT.html)
+9. [支付宝车载助手3.0发布，助力智能座舱打造下一代可靠可信生活服务](https://www.leiphone.com/category/industrynews/szJUnXEhChJQgJHZ.html)
+10. [具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题](https://www.leiphone.com/category/robot/UTZbbw7CrHpZvIS7.html)
 
 ## V2EX 热议
 
-1. [Antigravity 被封号了](https://www.v2ex.com/t/1260571) 「程序员」 — 💬 58
-2. [指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法](https://www.v2ex.com/t/1260584) 「程序员」 — 💬 34
-3. [买了 gemini pro 年会员，我后悔了。](https://www.v2ex.com/t/1260623) 「程序员」 — 💬 30
-4. [作为一名普通程序员，好像看不到未来了](https://www.v2ex.com/t/1260547) 「职场话题」 — 💬 28
-5. [办公室头顶装摄像头怎么摸鱼](https://www.v2ex.com/t/1260560) 「职场话题」 — 💬 22
-6. [我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版](https://www.v2ex.com/t/1260659) 「Google」 — 💬 20
+1. [想知道现在大学软件工程专业还教编程吗](https://www.v2ex.com/t/1260719) 「程序员」 — 💬 61
+2. [AI 全面接手编程工作后，感觉工作越来越无聊了](https://www.v2ex.com/t/1260812) 「职场话题」 — 💬 60
+3. [失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评](https://www.v2ex.com/t/1260803) 「分享创造」 — 💬 58
+4. [关于“婚姻和性义务”](https://www.v2ex.com/t/1260825) 「生活」 — 💬 57
+5. [个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。](https://www.v2ex.com/t/1260817) 「问与答」 — 💬 55
+6. [开智以后绝对不会买的衣服是什么](https://www.v2ex.com/t/1260826) 「生活」 — 💬 55
 
 ## Hacker News
 
-1. [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
-2. [Cryptography Incident Review Group](https://cirg.org/)
-3. [Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
-4. [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
-5. [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
-6. [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
-7. [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
-8. [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
+1. [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)
+2. [Researchers make AI text generation up to 7.5x faster without changing output](https://arxiv.org/abs/2611.33896)
+3. [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)
+4. [Rumours about AI lab cracking RSA-2048](https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/)
+5. [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies)
+6. [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+7. [Porting Old Llamasoft Games to iOS](https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/)
+8. [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
 
 ## TechCrunch
 
-1. [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
-2. [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
-3. [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
-4. [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)
-5. [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
+1. [India’s Astrobase raises $75M to build SpaceX-style reusable rockets](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/)
+2. [From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/)
+3. [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)
+4. [Is the newsletter business slowing down?](https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/)
+5. [SpaceX denies that Starlink was used by Iranian military against U.S.](https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
 
 ## The Verge
 
-1. [Almost every great Black Friday deal is still available](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)
-2. [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale)
-3. [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday)
-4. [People are pissed about Shrek 5’s new look](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look)
-5. [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale)
+1. [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
+2. [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)
+3. [Lip Critic’s Theft World is a thrilling blast of electro-punk](https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review)
+4. [My Frame TV died on Black Friday, so I bought a Hisense instead](https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday)
+5. [RuneScape breached, dev says change your password ASAP](https://www.theverge.com/tech/1045947/runescape-breach)
 
 ## Ars Technica
 
-1. [2026 Kindle Paperwhite review: Page-turn buttons are back, for a price](https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/)
-2. [The best Black Friday deals Ars could find](https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/)
-3. [Intel faced a choice: Give Trump 10% or face the consequences](https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/)
-4. [Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026](https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/)
-5. [Volvo's big batteries: We drive its updated 2028 plug-in hybrids](https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/)
+1. [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/)
+2. [2026 Kindle Paperwhite review: Page-turn buttons are back, for a price](https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/)
+3. [The best Black Friday deals Ars could find](https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/)
+4. [Intel faced a choice: Give Trump 10% or face the consequences](https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/)
+5. [Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026](https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/)
 
 ## GitHub Blog
 
@@ -129,6 +129,7 @@
 
 ## 历史归档
 
+- [2026-11-30](reports/2026-11-30.md)
 - [2026-11-29](reports/2026-11-29.md)
 - [2026-11-28](reports/2026-11-28.md)
 - [2026-11-27](reports/2026-11-27.md)
@@ -158,7 +159,6 @@
 - [2026-11-03](reports/2026-11-03.md)
 - [2026-11-02](reports/2026-11-02.md)
 - [2026-11-01](reports/2026-11-01.md)
-- [2026-10-31](reports/2026-10-31.md)
 
 ## 快速开始
 

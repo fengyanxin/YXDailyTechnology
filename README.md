@@ -5,123 +5,123 @@
 ## 今日日报
 
 
-> 自动生成于 2026-12-03 02:10 (北京时间)
+> 自动生成于 2026-12-04 06:05 (北京时间)
 
 ## IT之家
 
-1. [谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音](https://www.ithome.com/1/036/051.htm)
-2. [鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿](https://www.ithome.com/1/036/049.htm)
-3. [男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动](https://www.ithome.com/1/036/048.htm)
-4. [华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松](https://www.ithome.com/1/036/047.htm)
-5. [欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%](https://www.ithome.com/1/036/046.htm)
-6. [《地铁 2039》18 分钟实机演示公布：首次展示游戏 UI，完整关卡预计需 3~4 小时](https://www.ithome.com/1/036/045.htm)
-7. [小米科技盛会米粉招募开启，届时有望发布 Xiaomi 18 标准版手机](https://www.ithome.com/1/036/044.htm)
-8. [《腐烂国度 3》游戏 2027 年 3 月 2 日开启抢先体验，开发商 Undead Labs 已找到新发行商](https://www.ithome.com/1/036/043.htm)
-9. [OpenAI 宣布 ChatGPT 支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡](https://www.ithome.com/1/036/042.htm)
-10. [右舵版理想 MEGA 12 月 9 日登陆香港](https://www.ithome.com/1/036/041.htm)
+1. [EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架](https://www.ithome.com/1/036/673.htm)
+2. [Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团](https://www.ithome.com/1/036/671.htm)
+3. [英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz](https://www.ithome.com/1/036/669.htm)
+4. [绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统](https://www.ithome.com/1/036/668.htm)
+5. [单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录](https://www.ithome.com/1/036/665.htm)
+6. [华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里](https://www.ithome.com/1/036/657.htm)
+7. [欧盟指控 Meta 未能有效打击诈骗广告，涉嫌违反《数字服务法》](https://www.ithome.com/1/036/648.htm)
+8. [微信安卓版 8.0.81 最新官方内测版下载发布](https://www.ithome.com/1/036/647.htm)
+9. [华为 WATCH 6 系列智能手表推 HarmonyOS 7.0.0.115 升级，支持表端接听 / 挂断微信来电](https://www.ithome.com/1/036/646.htm)
+10. [消息称字节跳动旗下头显 PICO Space Pro 由歌尔股份代工](https://www.ithome.com/1/036/644.htm)
 
 ## 少数派
 
-1. [一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框](https://sspai.com/post/119918)
-2. [入门到精通：从今天开始成为感冒专家](https://sspai.com/post/84574)
-3. [久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验](https://sspai.com/post/119867)
-4. [派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等](https://sspai.com/post/119902)
-5. [社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧](https://sspai.com/post/119862)
-6. [往返日本数次，这是我的东京购物地图](https://sspai.com/post/119848)
-7. [怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA](https://sspai.com/post/119006)
-8. [派评 | 近期值得关注的 App](https://sspai.com/post/119811)
-9. [秋冬的甜与糯：南瓜和栗子的 13 道食谱](https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days)
-10. [从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669)
+1. [又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊](https://sspai.com/post/119984)
+2. [新玩意 257｜少数派的编辑们最近买了啥？](https://sspai.com/post/119988)
+3. [Oura Ring 5 体验：一枚替代不了手表的戒指](https://sspai.com/post/119957)
+4. [派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等](https://sspai.com/post/119930)
+5. [一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框](https://sspai.com/post/119918)
+6. [入门到精通：从今天开始成为感冒专家](https://sspai.com/post/84574)
+7. [久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验](https://sspai.com/post/119867)
+8. [派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等](https://sspai.com/post/119902)
+9. [社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧](https://sspai.com/post/119862)
+10. [往返日本数次，这是我的东京购物地图](https://sspai.com/post/119848)
 
 ## 爱范儿
 
-1. [以前修图靠手艺，现在还能靠小艺？](https://www.ifanr.com/1697741?utm_source=rss&utm_medium=rss&utm_campaign)
-2. [密码学要完了，你的密码也要完了｜附防范指南](https://www.ifanr.com/1697692?utm_source=rss&utm_medium=rss&utm_campaign)
-3. [这个 299 美元的「钥匙扣」，可能是明年最有趣的 AI 硬件 | AI 器物志](https://www.ifanr.com/1697668?utm_source=rss&utm_medium=rss&utm_campaign)
-4. [阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」](https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign)
-5. [骁龙与野生生物影像年赛合作的第 7 年，我看到了影像创作的自由边界被再一次拓宽了](https://www.ifanr.com/1697383?utm_source=rss&utm_medium=rss&utm_campaign)
-6. [保时捷纯电 718 即将发布，用上模拟换挡，就能留住老车迷吗？](https://www.ifanr.com/1697178?utm_source=rss&utm_medium=rss&utm_campaign)
-7. [「股神」巴菲特去世，享年 96 岁：他用一生证明了长期主义](https://www.ifanr.com/1697143?utm_source=rss&utm_medium=rss&utm_campaign)
-8. [早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月](https://www.ifanr.com/1697104?utm_source=rss&utm_medium=rss&utm_campaign)
-9. [影石 Ace Pro 3 体验：日常好用的扫街神器，「离经叛道」的运动相机](https://www.ifanr.com/1696169?utm_source=rss&utm_medium=rss&utm_campaign)
-10. [实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作](https://www.ifanr.com/1697071?utm_source=rss&utm_medium=rss&utm_campaign)
+1. [2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖](https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign)
+2. [新王 MiniMax M4 突袭！3T，谁说国模掉队了？](https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign)
+3. [刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」](https://www.ifanr.com/1698183?utm_source=rss&utm_medium=rss&utm_campaign)
+4. [跨越油电边界，奔驰造出了一套「最适合奔驰车主」的智能系统](https://www.ifanr.com/1698142?utm_source=rss&utm_medium=rss&utm_campaign)
+5. [刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系](https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign)
+6. [入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了](https://www.ifanr.com/1698035?utm_source=rss&utm_medium=rss&utm_campaign)
+7. [ChatGPT 四岁了，OpenAI 却迎来最糟糕的一年](https://www.ifanr.com/1697716?utm_source=rss&utm_medium=rss&utm_campaign)
+8. [「豆包版 Vision Pro」发布，能超越苹果吗？](https://www.ifanr.com/1697756?utm_source=rss&utm_medium=rss&utm_campaign)
+9. [早报｜华为给6.2万人升档涨薪/黄仁勋突然现身GTC大会，回应短暂离职/GTA6获评《时代》年度最佳游戏](https://www.ifanr.com/1697968?utm_source=rss&utm_medium=rss&utm_campaign)
+10. [以前修图靠手艺，现在还能靠小艺？](https://www.ifanr.com/1697741?utm_source=rss&utm_medium=rss&utm_campaign)
 
 ## 钛媒体
 
-1. [阳光电源估值逻辑再审视：储能溢价退潮，大象转身待新锚](https://www.tmtpost.com/8226316.html)
-2. [通用电梯拟2.31亿控股凡贤电子，主业连亏下跨界电感设备，四成股权质押担保业绩补偿](https://www.tmtpost.com/8225911.html)
-3. [试水付费会员，TikTok Shop走向传统电商腹地](https://www.tmtpost.com/8225708.html)
-4. [刘强东不下牌桌](https://www.tmtpost.com/8225024.html)
-5. [顶豪家族的妻子：Lori的沉默，与吴明华的独立](https://www.tmtpost.com/8226292.html)
-6. [蔚来李斌夫妇都不想下牌桌](https://www.tmtpost.com/8224708.html)
-7. [2001年旧服务器白菜价甩卖，2026年旧显卡租金翻倍](https://www.tmtpost.com/8224763.html)
-8. [被华为统治的阔直板：安卓为什么迟了半年？](https://www.tmtpost.com/8225433.html)
-9. [茅台就差给张雪定制一款摩托车白酒了](https://www.tmtpost.com/8226248.html)
-10. [黄仁勋的女婿Nico Caprez：一把锋利的瑞士军刀](https://www.tmtpost.com/8226288.html)
+1. [旗滨集团推14.27亿定增，逆周期扩张卡位玻璃基板谋升级](https://www.tmtpost.com/8227862.html)
+2. [新里程2.5亿关联收购康养资产：7个多月辗转落锤，三年承诺利润仅约对价三成丨并购一线](https://www.tmtpost.com/8227904.html)
+3. [20年后，亚马逊云科技为什么要重做云计算？](https://www.tmtpost.com/8227506.html)
+4. [芒果综艺的“剪刀差”生意](https://www.tmtpost.com/8227258.html)
+5. [字节，放不下硬件](https://www.tmtpost.com/8227466.html)
+6. [司机即服务，Robotruck的印钞机](https://www.tmtpost.com/8227228.html)
+7. [实测豆包购物：会推荐商品，但还不太会陪人逛街](https://www.tmtpost.com/8227217.html)
+8. [超40亿融资，对话OceanBase CTO 杨传辉：数据库如何被AGENT重做？](https://www.tmtpost.com/8227256.html)
+9. [给工程机械设备“换脑”：三一集团向AI原生机器人公司转型](https://www.tmtpost.com/8227288.html)
+10. [大厂“模型自由”终结：一场用组织换数据的静默交易](https://www.tmtpost.com/8225051.html)
 
 ## 雷锋网
 
-1. [75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)
-2. [阿里多模态「一门三杰」：可灵盖坤、字节周畅、阿里张迪同台打擂](https://www.leiphone.com/category/industrynews/pFw8yy0M72dmUT0Q.html)
-3. [Memories.ai沈俊潇：AI视频理解迎Claude时刻，「机器人数据」成杀手级场景丨多模态十人谈](https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html)
-4. [ACM MM 2026最佳论文DesignAsCode：重新定义 AI 海报设计 | GAIR Paper 153](https://www.leiphone.com/category/private/bFwC0SIB8pA52T8b.html)
-5. [NeurIPS 2026 首度跨三洲办会！刘铁岩成国内高校院所特邀演讲第一人](https://www.leiphone.com/category/private/SFWoU0Ojav7q87zk.html)
-6. [高分拒，低分录？AAAI 2027放榜，录用率跌至13%](https://www.leiphone.com/category/private/UboslrC1S5X6Hrfq.html)
-7. [从一只手机壳看东南亚3C消费：Shopee卖家如何找到品类机会？](https://www.leiphone.com/category/industrynews/YwNCXYKa5txM54k8.html)
-8. [零跑连续5个月交付破10万辆，为什么还要认真做一台小车？](https://www.leiphone.com/category/transportation/yzlMjBtan9KPFoaC.html)
-9. [李斌谈蔚来2027年增长：ES8一年多卖了17万辆之后，下一个增长点在哪？](https://www.leiphone.com/category/transportation/TDiKNwXL1iqY92W3.html)
-10. [刚刚，安谋科技与清华AIR战略合作启航，聚焦视觉感知前沿技术](https://www.leiphone.com/category/industrynews/UV8FlYNBTzdrV2ph.html)
+1. [抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、数码国补将取消，淘宝、京东等平台客服回应](https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html)
+2. [国内首款口服减重GLP-1药物穆优达®在美团买药开启预售](https://www.leiphone.com/category/industrynews/U4Sf65viL0ZFHOtV.html)
+3. [罗小黑诉拓竹MakerWorld案一审宣判：模型平台胜诉](https://www.leiphone.com/category/industrynews/SVg08XHDUhOI1OKQ.html)
+4. [小米通讯获评“全国质量奖”，三项技术成果同获“质量技术奖”](https://www.leiphone.com/category/industrynews/gDwsu6Bv3rA2N67I.html)
+5. [车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速](https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html)
+6. [速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接](https://www.leiphone.com/category/industrynews/BEeVM2flxV7AhyWb.html)
+7. [速卖通YouTube合作后首个黑五，5万博主在视频里挂上速卖通链接](https://www.leiphone.com/category/industrynews/4E5FkFQFeMX0IICv.html)
+8. [智谱GLM-5.4上架百度词元所](https://www.leiphone.com/category/industrynews/5CS8sYHGwUr85fgi.html)
+9. [比亚迪方程豹鲨鱼皮卡国内上市，售价21.68万元](https://www.leiphone.com/category/industrynews/OyjRVsXj8KPcql7F.html)
+10. [PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验](https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html)
 
 ## V2EX 热议
 
-1. [全开源的纯 Go 渲染的轻量不弱的代码编辑器 - Huncrow，支持三端，毫秒级启动、低内存，LSP、Git 等均支持（评论回复随机抽 50 名回复用户送 50$V2EX）](https://www.v2ex.com/t/1261432) 「分享创造」 — 💬 181
-2. [[送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点](https://www.v2ex.com/t/1261517) 「分享创造」 — 💬 123
-3. [资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？](https://www.v2ex.com/t/1261435) 「分享创造」 — 💬 94
-4. [AI 带来平权还是极权？](https://www.v2ex.com/t/1261465) 「人工智能」 — 💬 94
-5. [国模要不是自己用 我差点就信了 Deepseek 能胜 grok??](https://www.v2ex.com/t/1261485) 「人工智能」 — 💬 87
-6. [假如现在我刚毕业的那一年，我会持续这些什么事情让我过得好一点](https://www.v2ex.com/t/1261442) 「职场话题」 — 💬 69
+1. [是否要离婚](https://www.v2ex.com/t/1261774) 「生活」 — 💬 488
+2. [还有未来吗？](https://www.v2ex.com/t/1261839) 「职场话题」 — 💬 107
+3. [公务员原来不能编程接私活啊](https://www.v2ex.com/t/1261765) 「职场话题」 — 💬 107
+4. [现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？](https://www.v2ex.com/t/1261828) 「创业组队」 — 💬 93
+5. [给孩子买的衣服，可能是狗穿过的...](https://www.v2ex.com/t/1261793) 「生活」 — 💬 88
+6. [菊花一紧！千万别随便退登你的谷歌老号！](https://www.v2ex.com/t/1261776) 「程序员」 — 💬 81
 
 ## Hacker News
 
-1. [Subminute CI](https://engineering.moab.com/posts/subminute-ci/)
-2. [Ford Recalls over 700k Cars After Two Deaths from Carbon Monoxide Poisoning](https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8)
-3. [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
-4. [Lawmakers describe 'willful blindness' by Nvidia's Huang about national security](https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings)
-5. [B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP](https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396)
-6. [Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge](https://www.msn.com/en-us/news/other/ar-AA2ixkub)
-7. [Finding faster quantum algorithms with agents and formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
-8. [AI 'Prepping' for the Medium Term](https://anil.recoil.org/notes/ai-prepping)
+1. [Redmond WA Police secretly implemented AI mass surveillance](https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/)
+2. [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090)
+3. [Vitalik Buterin: How to hard-fork to save most funds in a quantum emergency (2024)](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901)
+4. [Critical 21-year-old Linux flaw lets hackers bypass firewall rules](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/)
+5. [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/)
+6. [Flux 3.1 Image](https://bfl.ai/blog/flux-3-1)
+7. [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)
+8. [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
 
 ## TechCrunch
 
-1. [AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
-2. [Android’s new voice broadcasting feature could make noisy places more accessible](https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/)
-3. [Nvidia CEO Jensen Huang’s hearing in a word: Yikes](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
-4. [Instagram cracks down on undisclosed realistic AI-generated content](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
-5. [Uber rival Bolt to acquire Bird and Spin assets in North American expansion](https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/)
+1. [Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/)
+2. [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)
+3. [The most important indicator in AI hasn’t turned red yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
+4. [Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)
+5. [YouTube TV’s base plan price is increasing by $7](https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/)
 
 ## The Verge
 
-1. [Want to do your own peptide research? There’s a data problem](https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap)
-2. [Twitch’s CEO is stepping down](https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down)
-3. [Mastodon launches a big update with pop-out composer and a visual refresh](https://www.theverge.com/tech/1048839/mastodon-redesign-5-update)
-4. [Instagram bans ‘unlabeled realistic AI content’ from recommendations](https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked)
-5. [The latest iPads deals have erased their price increases](https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple)
+1. [9 big moments from Jensen Huang’s hearing](https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments)
+2. [Congress to Jensen: Seriously?](https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing)
+3. [Twitch’s new CEO says gaming prepared him to become an executive](https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming)
+4. [Google’s easy-to-use mesh router is on sale for nearly a third of its usual price](https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026)
+5. [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)
 
 ## Ars Technica
 
-1. [How new materials can beat copper for internal chip wiring](https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/)
-2. [Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines](https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/)
-3. [Professor says West Point fired him for challenging climate science censorship](https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/)
-4. [You can now hail a robotaxi through Uber in Las Vegas](https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/)
-5. [Do adults need a measles booster vaccine? It's complicated.](https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/)
+1. [Amazon tightens safety rules after AI toys teach kids about knives and sex](https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/)
+2. [Two intact royal tombs discovered in Guatemalan jungle](https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/)
+3. [The Apollo 11 memorabilia hiding in Rocky for 50 years](https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/)
+4. [Google gives Googlebook OS some much-needed attention in big December update](https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/)
+5. [Ukraine’s robot missions and Russian war casualties both reach record highs](https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/)
 
 ## GitHub Blog
 
-1. [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
-2. [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)
-3. [Art of play in the age of AI](https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/)
-4. [How to choose the next safe step in application modernization](https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/)
+1. [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/)
+2. [More agents, fewer blind spots: Inside GitHub Copilot code review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)
+3. [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)
+4. [Art of play in the age of AI](https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/)
 
 ---
 
@@ -129,6 +129,7 @@
 
 ## 历史归档
 
+- [2026-12-04](reports/2026-12-04.md)
 - [2026-12-03](reports/2026-12-03.md)
 - [2026-12-01](reports/2026-12-01.md)
 - [2026-11-30](reports/2026-11-30.md)
@@ -158,7 +159,6 @@
 - [2026-11-06](reports/2026-11-06.md)
 - [2026-11-05](reports/2026-11-05.md)
 - [2026-11-04](reports/2026-11-04.md)
-- [2026-11-03](reports/2026-11-03.md)
 
 ## 快速开始
 

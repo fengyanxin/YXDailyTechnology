@@ -5,108 +5,95 @@
 ## 今日日报
 
 
-> 自动生成于 2026-12-12 20:17 (北京时间)
+> 自动生成于 2026-12-13 17:58 (北京时间)
 
 ## IT之家
 
-1. [惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存](https://www.ithome.com/1/041/033.htm)
-2. [蔚来萤火虫「glow rod」收藏版车型开售：全球仅 3 台，整车售 18.18 万元](https://www.ithome.com/1/041/031.htm)
-3. [比亚迪方程豹钛 6 谍照曝光：延续方盒子设计，预计明年上半年推出](https://www.ithome.com/1/041/030.htm)
-4. [消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野](https://www.ithome.com/1/041/029.htm)
-5. [《堕落之主 2》2027 年 4 月 29 日发售，登陆 PC、PS5、Xbox 和任天堂 Switch 2](https://www.ithome.com/1/041/028.htm)
-6. [英特尔马来西亚槟城先进封装厂 PG18 计划 2027 年 1 月开业：计划投资 27 亿美元，EMIB-T 量产同步启动](https://www.ithome.com/1/041/027.htm)
-7. [商务部约谈通用汽车等美国车企：就网联汽车安全法案表明立场，提醒不要做有损中美经贸关系稳定的事](https://www.ithome.com/1/041/026.htm)
-8. [微星 MAG OLED 272QEX24 显示器开售：26.5 英寸 2K 240Hz，2299 元](https://www.ithome.com/1/041/024.htm)
-9. [工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破](https://www.ithome.com/1/041/023.htm)
-10. [Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型](https://www.ithome.com/1/041/022.htm)
+1. [爆料称顽皮狗新作《星际：异端先知》仍计划 2027 年末发售](https://www.ithome.com/1/041/214.htm)
+2. [疑似蔚来 ES8 年度改款谍照曝光，现款售价 40.68 万起](https://www.ithome.com/1/041/213.htm)
+3. [魅族将于 2027 年起停止海外地区的 Flyme 云服务](https://www.ithome.com/1/041/212.htm)
+4. [国盾量子发布国产量子计算操作系统 ez-Q OS，两条指令完成量子比特翻转再测量](https://www.ithome.com/1/041/211.htm)
+5. [消息称比亚迪天神之眼辅助驾驶明年将在欧洲正式启用，包含城市领航](https://www.ithome.com/1/041/198.htm)
+6. [长三角首个“华龙一号”核电项目，中广核浙江三澳 2 号机组首次并网成功](https://www.ithome.com/1/041/197.htm)
+7. [三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布](https://www.ithome.com/1/041/196.htm)
+8. [腾讯 WorkBuddy：教师认证奖励从 1000 积分升级至 2000 积分](https://www.ithome.com/1/041/195.htm)
+9. [LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造](https://www.ithome.com/1/041/194.htm)
+10. [补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器](https://www.ithome.com/1/041/191.htm)
 
 ## 少数派
 
-1. [如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)
-2. [2026 全球主流 AI 大模型实测盘点](https://sspai.com/post/120297)
-3. [本周看什么 | 最近值得一看的 11 部作品](https://sspai.com/post/120420)
-4. [Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案](https://sspai.com/post/84834)
-5. [AI 时代，孩子还需要培养阅读能力吗？](https://sspai.com/post/118462)
-6. [派早报：小米推出多款新品等](https://sspai.com/post/120372)
-7. [一日一技｜借 ESP8266 实现 NAS 远程开机](https://sspai.com/post/117393)
-8. [冬天也不用裹成球，这是你需要了解的冬季穿衣指南](https://sspai.com/post/93614)
-9. [派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等](https://sspai.com/post/120288)
-10. [大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法](https://sspai.com/post/120244)
+1. [我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告](https://sspai.com/post/118271)
+2. [如何看待可穿戴设备给出的健康建议？](https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices)
+3. [2026 全球主流 AI 大模型实测盘点](https://sspai.com/post/120297)
+4. [本周看什么 | 最近值得一看的 11 部作品](https://sspai.com/post/120420)
+5. [Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案](https://sspai.com/post/84834)
+6. [AI 时代，孩子还需要培养阅读能力吗？](https://sspai.com/post/118462)
+7. [派早报：小米推出多款新品等](https://sspai.com/post/120372)
+8. [一日一技｜借 ESP8266 实现 NAS 远程开机](https://sspai.com/post/117393)
+9. [冬天也不用裹成球，这是你需要了解的冬季穿衣指南](https://sspai.com/post/93614)
+10. [派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等](https://sspai.com/post/120288)
 
 ## 爱范儿
 
-1. [这颗星球，总有一些生命让人念念不忘](https://www.ifanr.com/1700729?utm_source=rss&utm_medium=rss&utm_campaign)
-2. [早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司](https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign)
-3. [刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7](https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign)
-4. [老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机](https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign)
-5. [Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」](https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign)
-6. [把六个座位换成六个气缸，宝马 M240i 才是「理想的家」](https://www.ifanr.com/1700562?utm_source=rss&utm_medium=rss&utm_campaign)
-7. [TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战](https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign)
-8. [预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车](https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign)
-9. [早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏](https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign)
-10. [5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大](https://www.ifanr.com/1700258?utm_source=rss&utm_medium=rss&utm_campaign)
-
-## 钛媒体
-
-1. [左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑](https://www.tmtpost.com/8238148.html)
-2. [固态变压器赛道持续躁动，中科海奥最新拿下IGBT均压专利，SST的竞争到底在争什么？](https://www.tmtpost.com/8238170.html)
-3. [全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁](https://www.tmtpost.com/8238236.html)
-4. [腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台](https://www.tmtpost.com/8237989.html)
-5. [2026年，打工人给AI烧了多少钱？](https://www.tmtpost.com/8238085.html)
-6. [想不起扔在哪的机械硬盘，还有大批人在狂买](https://www.tmtpost.com/8238141.html)
-7. [34万元甩卖55%股权，美锦能源断臂止损，煤焦化持续失血，氢能仍未盈利，第二曲线何时跑通？](https://www.tmtpost.com/8238169.html)
-8. [独家｜轻舟智航两位高管离职，业务产生调整](https://www.tmtpost.com/8237799.html)
-9. [从资本造梦到泡沫退潮，低空经济开始重新算账](https://www.tmtpost.com/8238121.html)
-10. [被挤压的中腰部茶饮：坚守已是胜利](https://www.tmtpost.com/8237946.html)
+1. [刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜](https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign)
+2. [这颗星球，总有一些生命让人念念不忘](https://www.ifanr.com/1700729?utm_source=rss&utm_medium=rss&utm_campaign)
+3. [早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司](https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign)
+4. [刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7](https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign)
+5. [老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机](https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign)
+6. [Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」](https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign)
+7. [把六个座位换成六个气缸，宝马 M240i 才是「理想的家」](https://www.ifanr.com/1700562?utm_source=rss&utm_medium=rss&utm_campaign)
+8. [TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战](https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign)
+9. [预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车](https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign)
+10. [早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏](https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign)
 
 ## 雷锋网
 
-1. [打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”](https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html)
-2. [羊年贺岁装帧册首次线上发行，支付宝上可预约](https://www.leiphone.com/category/industrynews/dEwYMUs9gWDZEPry.html)
-3. [美团民宿报告：约48万家民宿开在非遗美食200米生活圈内](https://www.leiphone.com/category/industrynews/GpfobgykqeaIZg7R.html)
-4. [中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统](https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html)
-5. [小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区](https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html)
-6. [颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM](https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html)
-7. [Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？](https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html)
-8. [27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一](https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html)
-9. [不动液冷系统，只换一块冷板，GPU就能再降10℃？](https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html)
-10. [智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型](https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html)
+1. [IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一](https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html)
+2. [IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一](https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html)
+3. [2026年前三季度，追觅扫地机销额出货量位居欧洲第一](https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html)
+4. [追觅扫地机欧洲市场双第一，筑牢增长基本盘](https://www.leiphone.com/category/industrynews/UEnkLONcZJpQeLq7.html)
+5. [AI办公进企业，WPS Comate的To B生意怎么做？](https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html)
+6. [清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机](https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html)
+7. [打造具身智能的“图灵测试”，蚂蚁ATEC2026让机器人上山“越野”](https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html)
+8. [羊年贺岁装帧册首次线上发行，支付宝上可预约](https://www.leiphone.com/category/industrynews/dEwYMUs9gWDZEPry.html)
+9. [美团民宿报告：约48万家民宿开在非遗美食200米生活圈内](https://www.leiphone.com/category/industrynews/GpfobgykqeaIZg7R.html)
+10. [中国全彩 AR 突破微型化与量产瓶颈，雷鸟创新发布第四代彩色光学系统](https://www.leiphone.com/category/weiwu/0j46v22NxkZzkkN1.html)
 
 ## V2EX 热议
 
-1. [我也做了一个爆火的网站](https://www.v2ex.com/t/1264015) 「分享创造」 — 💬 62
-2. [何去，何从](https://www.v2ex.com/t/1264100) 「问与答」 — 💬 58
-3. [瘫坐！6.3 很好用！](https://www.v2ex.com/t/1264049) 「OpenAI」 — 💬 55
-4. [GPT-6.3 Astra 这一波 直接真正拉开了与国模的差距](https://www.v2ex.com/t/1264108) 「OpenAI」 — 💬 30
-5. [为什么大家这么喜欢旁路由而不是二级路由](https://www.v2ex.com/t/1264032) 「路由器」 — 💬 28
-6. [没有人觉得“数字游民”这个概念本身很骗局吗](https://www.v2ex.com/t/1264097) 「数字游民」 — 💬 28
+1. [[AIask]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。](https://www.v2ex.com/t/1264250) 「推广」 — 💬 66
+2. [我开发了一个实时换脸播放器 App，内置浏览器换脸。送 20 个兑换码。先到先得。](https://www.v2ex.com/t/1264221) 「推广」 — 💬 42
+3. [gpt 6.3 astra ultra 未能解决我的项目问题，花了一天 10-20 小时高强度使用未果，换 gemini 不到 1 小时完美解决](https://www.v2ex.com/t/1264237) 「OpenAI」 — 💬 30
+4. [macOS 加密备份工具 Arklet 更新到 0.5.0：新增 Apple 照片冷备、压缩限速与快照对比（送 Pro 买断码）](https://www.v2ex.com/t/1264242) 「分享创造」 — 💬 28
+5. [怎样发现那些冷门好用的 App 呢？](https://www.v2ex.com/t/1264151) 「问与答」 — 💬 22
+6. [大陆如何入金到港卡损耗最小？](https://www.v2ex.com/t/1264176) 「问与答」 — 💬 22
 
 ## Hacker News
 
-1. [Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb)
-2. [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/)
-3. [One-shot fifteen minute game creation as an AI benchmark](https://news.ycombinator.com/item?id=50864361)
-4. [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups)
-5. [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
-6. [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
-7. [Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)](https://rdui.app)
-8. [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
+1. [Tracing PostgreSQL Production Builds with eBPF and Dwarf](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html)
+2. [Oxford Handbooks](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)
+3. [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
+4. [OriDomi – fold the DOM like paper](https://oridomi.dmotz.net/)
+5. [Inside Nokia's 60 KB General MIDI Soundbank](https://www.mattmontag.com/music/nokia-chippy-soundbank)
+6. [RScode: A VSCode Clone in Rust](https://github.com/rokartur/rscode)
+7. [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
+8. [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
 
 ## TechCrunch
 
-1. [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
-2. [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
-3. [Anthropic co-founder Tom Brown is giving kids a piece of the AI boom](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/)
-4. [Threads gets its own version of Instagram’s ‘Close Friends’](https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/)
-5. [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
+1. [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/)
+2. [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+3. [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)
+4. [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)
+5. [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
 
 ## The Verge
 
-1. [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
-2. [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
-3. [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy)
-4. [Matic is making a robot with arms](https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser)
-5. [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)
+1. [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
+2. [I tested a bunch of Switch 2 screen protectors, and these are the best](https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte)
+3. [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
+4. [Ledger tells Taproot users to move funds](https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds)
+5. [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire)
 
 ## Ars Technica
 
@@ -129,6 +116,7 @@
 
 ## 历史归档
 
+- [2026-12-13](reports/2026-12-13.md)
 - [2026-12-12](reports/2026-12-12.md)
 - [2026-12-11](reports/2026-12-11.md)
 - [2026-12-10](reports/2026-12-10.md)
@@ -158,7 +146,6 @@
 - [2026-11-15](reports/2026-11-15.md)
 - [2026-11-14](reports/2026-11-14.md)
 - [2026-11-13](reports/2026-11-13.md)
-- [2026-11-12](reports/2026-11-12.md)
 
 ## 快速开始
 

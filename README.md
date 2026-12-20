@@ -5,33 +5,33 @@
 ## 今日日报
 
 
-> 自动生成于 2026-12-19 10:03 (北京时间)
+> 自动生成于 2026-12-20 09:51 (北京时间)
 
 ## IT之家
 
-1. [吉利、雷诺合资的浩思动力推出新型动力总成 F20，有望实现“油改混”“电改混”](https://www.ithome.com/1/044/393.htm)
-2. [“尊界 V800 事件”调查结果发布，央视详解如何明确断裂原因是在结构强度设计上](https://www.ithome.com/1/044/392.htm)
-3. [Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11](https://www.ithome.com/1/044/391.htm)
-4. [HMD Solo 2 工程机外观谍照曝光：紫光展锐 T7250 + 8GB RAM](https://www.ithome.com/1/044/390.htm)
-5. [Retroid 官宣 Pocket Flip 3 游戏掌机，转轴结构迎来重新设计](https://www.ithome.com/1/044/389.htm)
-6. [父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”](https://www.ithome.com/1/044/388.htm)
-7. [尊界 V800 刹车踏板总成支架断裂调查结果公布，江汽集团发表声明致歉](https://www.ithome.com/1/044/387.htm)
-8. [专家解读“尊界 V800 刹车踏板总成支架断裂事件”：材料选型非此次事件成因](https://www.ithome.com/1/044/386.htm)
-9. [检验全过程留痕：央视披露尊界 V800 调查细节，启用“一南一北”两大检验机构](https://www.ithome.com/1/044/385.htm)
-10. [全美首个末端配送新规落地：纽约通过《配送保护法案》保障工人权益，亚马逊警告市民运费将涨最高 5 美元](https://www.ithome.com/1/044/384.htm)
+1. [马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI](https://www.ithome.com/1/044/671.htm)
+2. [比亚迪李云飞：方程豹钛 7 全球销量接近 40 万台，将于明年 2 月中旬在澳洲上市](https://www.ithome.com/1/044/670.htm)
+3. [外媒吐槽微软 Microsoft 365 Personal 订阅计划“涨价又缩水”，所谓“独家优惠价”实为两年前标准价](https://www.ithome.com/1/044/669.htm)
+4. [岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型](https://www.ithome.com/1/044/668.htm)
+5. [自发光进入华硕主流电竞显示器产品线：首批 4 款电竞特工 26.5" QHD 240Hz 发布](https://www.ithome.com/1/044/667.htm)
+6. [苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头](https://www.ithome.com/1/044/666.htm)
+7. [Cloudflare CEO 预警未来数年网安领域将出现大动荡，部分金融机构可能因未及时修复漏洞蒙受重大损失](https://www.ithome.com/1/044/665.htm)
+8. [Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置](https://www.ithome.com/1/044/664.htm)
+9. [斯坦福大学研究：三星 Galaxy Watch 对中重度睡眠呼吸暂停的检出率达 94%](https://www.ithome.com/1/044/663.htm)
+10. [澳大利亚遭遇空前网络攻击潮，内政部也未能幸免](https://www.ithome.com/1/044/662.htm)
 
 ## 少数派
 
-1. [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120995)
-2. [具透 Plus：近期你可能感兴趣的小众硬件和外设](https://sspai.com/prime/story/inside-release-notes-261218)
-3. [受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey](https://sspai.com/post/119798)
-4. [11月音乐精选：听这6张专辑，开启新的缘分](https://sspai.com/post/120946)
-5. [派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等](https://sspai.com/post/120954)
-6. [你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧](https://sspai.com/post/99910)
-7. [淘宝开店两年多，我开始用 AI 打理自己的生意](https://sspai.com/post/120090)
-8. [趁着年底，我们把几款复古周边做成了盲盒](https://sspai.com/post/120850)
-9. [日记 App 的文艺复兴：一本有触感、可以翻动的数字手账](https://sspai.com/post/120537)
-10. [派早报：Google 发布决策模型 Gemini Decision 2 等](https://sspai.com/post/120876)
+1. [从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点](https://sspai.com/post/121048)
+2. [装了啥：少数派编辑部的年度应用](https://sspai.com/prime/story/zhuanglesha-261219)
+3. [中国古代寺庙认神指南](https://sspai.com/post/119975)
+4. [本周看什么 | 最近值得一看的 9 部作品](https://sspai.com/post/120995)
+5. [具透 Plus：近期你可能感兴趣的小众硬件和外设](https://sspai.com/prime/story/inside-release-notes-261218)
+6. [受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey](https://sspai.com/post/119798)
+7. [11月音乐精选：听这6张专辑，开启新的缘分](https://sspai.com/post/120946)
+8. [派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等](https://sspai.com/post/120954)
+9. [你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧](https://sspai.com/post/99910)
+10. [淘宝开店两年多，我开始用 AI 打理自己的生意](https://sspai.com/post/120090)
 
 ## 爱范儿
 
@@ -48,73 +48,73 @@
 
 ## 钛媒体
 
-1. [机器人数据的下一道关：标准与流动](https://www.tmtpost.com/8238446.html)
-2. [Edge AI Daily 早报（12月19日）](https://www.tmtpost.com/8246327.html)
-3. [从黑色素瘤到膀胱癌，“一人一药”癌症疫苗试探跨瘤种复制潜力丨行业风向标](https://www.tmtpost.com/8246087.html)
-4. [债务压顶、造血枯竭下陷资不抵债，珠海中富上演极限财务腾挪](https://www.tmtpost.com/8246108.html)
-5. [China’s ‘Silicon King’ Zhu Gongshan Under Investigation as GCL Empi Comes Under Scrutiny](https://www.tmtpost.com/8246168.html)
-6. [China's Gaming User Base Hits Record 687 Million in 2026](https://www.tmtpost.com/8246148.html)
-7. [Seedance2.6上线在即，可视频赛道已经“变天”了](https://www.tmtpost.com/8245807.html)
-8. [星星人上春晚，泡泡玛特能反弹了吗？](https://www.tmtpost.com/8245774.html)
-9. [视频大模型，一年跑进决赛圈](https://www.tmtpost.com/8245860.html)
-10. [人工智能基础设施的另一面：从能力建设到价值体系构建](https://www.tmtpost.com/8246124.html)
+1. [Edge AI Daily 早报（12月20日）](https://www.tmtpost.com/8246828.html)
+2. [为什么汽车上的塑料件越来越多？](https://www.tmtpost.com/8246815.html)
+3. [升级！北京日报智源GEO首批加入百度百科可信知识共建联盟](https://www.tmtpost.com/8246775.html)
+4. [“物流有数”上线：国家级物流平台先从“联接”做起](https://www.tmtpost.com/8246746.html)
+5. [1年14万亿Token，TCL把AI落地的焦虑搞没了](https://www.tmtpost.com/8246373.html)
+6. [消费税改革背后，一套延续数十年的发展逻辑正在改变](https://www.tmtpost.com/8246462.html)
+7. [在欧洲，亚马逊开始学习拼多多](https://www.tmtpost.com/8246313.html)
+8. [AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价](https://www.tmtpost.com/8245322.html)
+9. [社保基金明年可投，REITs接得住多少长钱？](https://www.tmtpost.com/8246457.html)
+10. [程序员连代码都不用看了？Anthropic开源新语言Rattle](https://www.tmtpost.com/8246526.html)
 
 ## 雷锋网
 
-1. [特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报](https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html)
-2. [60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系](https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html)
-3. [云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人](https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html)
-4. [从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会](https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html)
-5. [金山世游《鹅鸭杀》入选2026年度精选移动游戏案例](https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html)
-6. [食品界“奥斯卡”天猫金麦奖出炉 良品铺子、美心等拿下大奖](https://www.leiphone.com/category/industrynews/7nTcvssgtJAJqHyQ.html)
-7. [GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程](https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html)
-8. [独家丨AWS 大中华区多位 L8 高管分工大调整](https://www.leiphone.com/category/industrynews/oVxlLW7fes39Pa0e.html)
-9. [刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明](https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html)
-10. [多拿 1530 万不要，Character.AI 为什么不卖给孙割？](https://www.leiphone.com/category/yanxishe/d0yVULkXQiJP3A2N.html)
+1. [基座模型时代，地平线筑起技术底座](https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html)
+2. [地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程](https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html)
+3. [地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭](https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html)
+4. [地平线公布最新技术进展，携手产业伙伴共赴物理AI新征程](https://www.leiphone.com/category/chips/mrRCnNvUY7zzxP8g.html)
+5. [特朗普：如果美国不卖，中国很快就能造出非常好的芯片；知名酒企因为AI，全员年涨薪6000元；长安汽车：暂缓阿维塔10%股权转让丨雷峰早报](https://www.leiphone.com/category/zaobao/1GudSVQRDEXp771A.html)
+6. [60万保时捷报价13万无人买！网友：这些豪车买得起养不起；新国标充电宝卖到四百多元，涨价60元到100元；曝黄仁勋承认与更多女性发生关系](https://www.leiphone.com/category/zaobao/IL9Ps5W2QsZ073yI.html)
+7. [云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人](https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html)
+8. [从好莱坞工作室到车企与机器人团队，Seedance 客户生态亮相 FORCE 大会](https://www.leiphone.com/category/industrynews/GY9mCJ8U13ouONut.html)
+9. [金山世游《鹅鸭杀》入选2026年度精选移动游戏案例](https://www.leiphone.com/category/industrynews/jL7CjkbSEcPxal1X.html)
+10. [食品界“奥斯卡”天猫金麦奖出炉 良品铺子、美心等拿下大奖](https://www.leiphone.com/category/industrynews/7nTcvssgtJAJqHyQ.html)
 
 ## V2EX 热议
 
-1. [没想到过去一年多老婆一直在和闺蜜蛐蛐我，想离婚了。](https://www.v2ex.com/t/1265743) 「情感问题」 — 💬 126
-2. [想知道各位是怎么处理鼻毛的](https://www.v2ex.com/t/1265630) 「生活」 — 💬 103
-3. [又到周五了，大家这周末都准备干什么](https://www.v2ex.com/t/1265649) 「杭州」 — 💬 86
-4. [支付宝礼品卡的道路彻底走不通了；没有 VISA 卡的咋办呀？](https://www.v2ex.com/t/1265626) 「程序员」 — 💬 84
-5. [新开的草缸，肯定要炫一下的](https://www.v2ex.com/t/1265622) 「生活」 — 💬 69
-6. [早上跟同事讨论了手机上的云服务的问题. 大伙都开云服务了吗?](https://www.v2ex.com/t/1265642) 「iCloud」 — 💬 69
+1. [[求助] 先接受保底 Offer，还是继续等机会](https://www.v2ex.com/t/1265894) 「职场话题」 — 💬 54
+2. [NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端](https://www.v2ex.com/t/1265858) 「分享创造」 — 💬 41
+3. [工作困境，该何去何从(二)](https://www.v2ex.com/t/1265869) 「职场话题」 — 💬 38
+4. [@88.com 完美邮箱即将停止运营](https://www.v2ex.com/t/1265888) 「分享发现」 — 💬 35
+5. [尊界 V800 S800 等召回](https://www.v2ex.com/t/1265929) 「汽车」 — 💬 33
+6. [大家跑本地模型吗？](https://www.v2ex.com/t/1265956) 「Local LLM」 — 💬 30
 
 ## Hacker News
 
-1. [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
-2. [Muse Video 2](https://dev.meta.ai/models/muse-video)
-3. [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
-4. [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)
-5. [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)
-6. [Immich v4.0](https://immich.app/blog/v4.0.0-release)
-7. [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
-8. [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+1. [OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026)
+2. [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
+3. [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/#exploitation)
+4. [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
+5. [SSHush – a policy-aware SSH agent](https://sshu.sh/)
+6. [Signal Desktop Retains Contact Info After You Delete a Chat](https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/)
+7. [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
+8. [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901)
 
 ## TechCrunch
 
-1. [What Colossal didn’t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
-2. [a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
-3. [Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/)
-4. [EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
-5. [Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+1. [Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban](https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/)
+2. [FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+3. [Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+4. [The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free](https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/)
+5. [The best gadgets to make traveling easier this holiday season](https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/)
 
 ## The Verge
 
-1. [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
-2. [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
-3. [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
-4. [Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday](https://www.theverge.com/games/1059335/vampire-survivors-party-poncle)
-5. [Amazon’s latest streaming sticks are over 50 percent off right now](https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale)
+1. [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)
+2. [The Verge’s 2026 holiday gift guide for kids](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026)
+3. [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)
+4. [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)
+5. [It sure looks like LG tried to cheat on TV benchmarks earlier this year](https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware)
 
 ## Ars Technica
 
-1. [Chemists turn carbon dioxide from the air into recyclable plastic](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/)
-2. [PBS station learned “important lessons” after losing access to 50TB of data](https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/)
-3. [Mom sues Google, says Gemini urged teen daughter to run away](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/)
-4. [Here's the roadmap for Starship's first flight from Florida's Space Coast](https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/)
-5. [State Department takes systems offline amid cybersecurity investigation](https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/)
+1. [Review: With Dune Part III, we have a sci-fi trilogy for the ages](https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/)
+2. [Trump aims to cement lax methane rules for oil and gas](https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/)
+3. [Chemists turn carbon dioxide from the air into recyclable plastic](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/)
+4. [PBS station learned “important lessons” after losing access to 50TB of data](https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/)
+5. [Mom sues Google, says Gemini urged teen daughter to run away](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/)
 
 ## GitHub Blog
 
@@ -129,6 +129,7 @@
 
 ## 历史归档
 
+- [2026-12-20](reports/2026-12-20.md)
 - [2026-12-19](reports/2026-12-19.md)
 - [2026-12-18](reports/2026-12-18.md)
 - [2026-12-17](reports/2026-12-17.md)
@@ -158,7 +159,6 @@
 - [2026-11-21](reports/2026-11-21.md)
 - [2026-11-20](reports/2026-11-20.md)
 - [2026-11-19](reports/2026-11-19.md)
-- [2026-11-18](reports/2026-11-18.md)
 
 ## 快速开始
 

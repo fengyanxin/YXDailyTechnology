@@ -5,110 +5,110 @@
 ## 今日日报
 
 
-> 自动生成于 2026-12-28 10:48 (北京时间)
+> 自动生成于 2026-12-29 12:37 (北京时间)
 
 ## IT之家
 
-1. [“AI 教父”辛顿预警：2027 年，AI 行业可能遇到切尔诺贝利一样的事故](https://www.ithome.com/1/048/321.htm)
-2. [AOC 推出 Q27G41SE6 显示器：27" QHD 360Hz Fast IPS，支持三模切换](https://www.ithome.com/1/048/320.htm)
-3. [vivo 官宣 14 款机型 OriginOS 7 尝鲜招募：X90、iQOO 11 系列在列](https://www.ithome.com/1/048/316.htm)
-4. [荣耀官宣首款7英寸阔屏手机，定档1月4日发布](https://www.ithome.com/1/048/319.htm)
-5. [魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日](https://www.ithome.com/1/048/318.htm)
-6. [全球最大 NOR 闪存制造商华邦遭遇网络安全事故，部分信息系统被未经授权访问](https://www.ithome.com/1/048/317.htm)
-7. [HMD Solo 2 手机更多渲染图曝光：紫光展锐 T7250 + 8GB RAM](https://www.ithome.com/1/048/314.htm)
-8. [22 年经典电视频道“游戏风云”官宣下线](https://www.ithome.com/1/048/313.htm)
-9. [“7 英寸大阔”：荣耀 X90Pro Max 手机搭载 13500mAh 青海湖电池](https://www.ithome.com/1/048/309.htm)
-10. [消息称三星电机拟斥资 8000 亿韩元在釜山建设新 MLCC 产线，目标 2028 年量产](https://www.ithome.com/1/048/305.htm)
+1. [摩尔线程 MTT S180 敦煌限定典藏版显卡亮相：掐丝珐琅工艺，每张卡耗费 200 克白银](https://www.ithome.com/1/048/987.htm)
+2. [不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据](https://www.ithome.com/1/048/978.htm)
+3. [“令人失望”：曝三星 Galaxy S27 Ultra 手机 3 倍变焦 AI 味太重](https://www.ithome.com/1/048/977.htm)
+4. [摩尔线程 MUSA 6 全栈软硬件一体化解决方案发布，国内首发支持 Windows 和 WSL](https://www.ithome.com/1/048/967.htm)
+5. [Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计](https://www.ithome.com/1/048/953.htm)
+6. [尼康 Z 卡口全画幅新机曝光：小巧设计，Z6 III 同款 CMOS、处理器](https://www.ithome.com/1/048/943.htm)
+7. [摩尔线程 MTT X500 高性能专业显卡发布：192GB 超大显存，全球首创超级多屏互联](https://www.ithome.com/1/048/942.htm)
+8. [摩尔线程新品两连发：“发烧级 PC”MTT Gaming Monster、超级智能工作站 MTT Token Studio](https://www.ithome.com/1/048/941.htm)
+9. [摩托罗拉小折叠手机 Razr 27 认证曝光，支持 15W 无线快充](https://www.ithome.com/1/048/939.htm)
+10. [蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地](https://www.ithome.com/1/048/937.htm)
 
 ## 少数派
 
-1. [派早报：国补带动销售超 2.4 万亿，将优化实施机制](https://sspai.com/post/121734)
-2. [都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？](https://sspai.com/post/121442)
-3. [99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
-4. [本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
-5. [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
-6. [怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm](https://sspai.com/post/119962)
-7. [派早报：腾讯混元发布 Hy4.1 flash 模型等](https://sspai.com/post/121513)
-8. [30 岁开始的养老计划，为了 80 岁还能独立拉屎](https://sspai.com/post/121231)
-9. [给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？](https://sspai.com/post/121329)
-10. [震惊瘫坐之余，我们如何思考 AI「神迹」](https://sspai.com/post/121024)
+1. [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)
+2. [派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等](https://sspai.com/post/121835)
+3. [派评 | 近期值得关注的 App](https://sspai.com/post/121804)
+4. [教育的新目标，绝不是换套题来做](https://sspai.com/post/121710)
+5. [一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势](https://sspai.com/post/121230)
+6. [派早报：国补带动销售超 2.4 万亿，将优化实施机制](https://sspai.com/post/121734)
+7. [都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？](https://sspai.com/post/121442)
+8. [99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
+9. [本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
+10. [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
 
 ## 爱范儿
 
-1. [当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」](https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign)
-2. [早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密](https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign)
-3. [鸿蒙的第一个 1 亿，属于谁？](https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign)
-4. [这套挂在墙上的音响，装下了半个世纪的听歌史](https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign)
-5. [早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻](https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign)
-6. [什么样的辅助驾驶，才值得付费？](https://www.ifanr.com/1704616?utm_source=rss&utm_medium=rss&utm_campaign)
-7. [揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜先锋榜单](https://www.ifanr.com/1704595?utm_source=rss&utm_medium=rss&utm_campaign)
-8. [花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感](https://www.ifanr.com/1704388?utm_source=rss&utm_medium=rss&utm_campaign)
-9. [中国智能硬件出海，过去要说服消费者，现在还要说服 AI](https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign)
-10. [早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨](https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign)
+1. [当 AI 成为密码学「破壁人」，手机安全的底牌是什么？](https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign)
+2. [建议连夜卸载 Claude，这才叫 AI 安全](https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign)
+3. [早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架](https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign)
+4. [一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频](https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign)
+5. [史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3](https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign)
+6. [强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI](https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign)
+7. [花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德](https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign)
+8. [当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」](https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign)
+9. [早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密](https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign)
+10. [鸿蒙的第一个 1 亿，属于谁？](https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign)
 
 ## 钛媒体
 
-1. [硅谷精英：左手AI，右手玄学](https://www.tmtpost.com/8254626.html)
-2. [CES 2027前瞻：物理AI走到台前，机器人迎来商业化落地大考](https://www.tmtpost.com/8254671.html)
-3. [库博能源：产能利用率不足六成仍募资扩产，客户供应商双集中引关注](https://www.tmtpost.com/8249213.html)
-4. [外卖骑手闲下来了，但没有松弛下来](https://www.tmtpost.com/8254681.html)
-5. [Edge AI Daily 早报（12月28日）](https://www.tmtpost.com/8254722.html)
-6. [【钛晨报】北京印发“十五五”金融业发展规划，部署8方面30项任务；Anthropic限制外部预训练研究，蚂蚁、原点星辉等中国公司接连反制；高盛：今年存储芯片价格已暴涨300%，预计2028年转跌](https://www.tmtpost.com/8254620.html)
-7. [比亚迪和吉利的第二战场，打到了新能源轻卡](https://www.tmtpost.com/8254454.html)
-8. [老外开始组团来中国看病了](https://www.tmtpost.com/8254413.html)
-9. [飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组](https://www.tmtpost.com/8238826.html)
-10. [一个月砸超23亿连投两大电池厂，小米下的什么棋？](https://www.tmtpost.com/8254202.html)
+1. [这一年，AI办公里的钱、人和时间](https://www.tmtpost.com/8256163.html)
+2. [开了一场选题会，够三个AI干多少活？](https://www.tmtpost.com/8256102.html)
+3. [安芯网盾姜向前：AI安全时代，一根火柴就可能点燃一栋大楼](https://www.tmtpost.com/8255946.html)
+4. [OpenAI连发8篇论文，剑指世界七大数学难题之一](https://www.tmtpost.com/8256147.html)
+5. [盘点丨2026年，谁的IPO梦碎了？](https://www.tmtpost.com/8256023.html)
+6. [当所有人穿同一件黑羽绒服：冬季穿搭的"去统一化"实验](https://www.tmtpost.com/8256028.html)
+7. [今日图表：美国运通可能会迎来强势回归](https://www.tmtpost.com/8256075.html)
+8. [从四轮到两轮，这届打工人不再困在通勤里](https://www.tmtpost.com/8255604.html)
+9. [苹果的AI投入策略帮助它赢下2026，更聪明的Siri或许能助力2027](https://www.tmtpost.com/8256019.html)
+10. [为什么Visa有望迎来自2019年以来表现最好的一年](https://www.tmtpost.com/8255995.html)
 
 ## V2EX 热议
 
-1. [赶在 2026 的尾巴,签署了无限期合同.](https://www.v2ex.com/t/1268041) 「职场话题」 — 💬 68
-2. [36 岁程序员，远程开发，认真找对象（男找女）](https://www.v2ex.com/t/1267965) 「相亲」 — 💬 68
-3. [其实对开发岗位而言，记考勤没有任何意义](https://www.v2ex.com/t/1267962) 「职场话题」 — 💬 51
-4. [总结一下 claude 被封后，这半个月的损失](https://www.v2ex.com/t/1267951) 「Claude」 — 💬 50
-5. [9key 一家把中转站做成交易市场网站！每天送 [2000 万 TOKEN] 体验额度！](https://www.v2ex.com/t/1267933) 「推广」 — 💬 48
-6. [为啥 b 站一直不优化视频播放音画不同步的问题？](https://www.v2ex.com/t/1267950) 「问与答」 — 💬 47
+1. [今年以来，你们都替换了哪些 app？我先来](https://www.v2ex.com/t/1268246) 「程序员」 — 💬 131
+2. [又被裁了，烦死个熊人](https://www.v2ex.com/t/1268362) 「职场话题」 — 💬 119
+3. [没衣服穿了，佬们一般是在哪买衣服](https://www.v2ex.com/t/1268176) 「上海」 — 💬 88
+4. [女朋友多次与前任越界，为什么还愿意继续这段感情？](https://www.v2ex.com/t/1268408) 「情感问题」 — 💬 79
+5. [媳妇想带其他家的孩子和自家的孩子,晚上在家辅导他们作业，没有费用的那种，这正常吗](https://www.v2ex.com/t/1268360) 「生活」 — 💬 58
+6. [我活着就是悲剧](https://www.v2ex.com/t/1268398) 「生活」 — 💬 55
 
 ## Hacker News
 
-1. [Anthropic trying to hide submissions on HN wrt kill authority for Claude](https://news.ycombinator.com/item?id=51080871)
-2. [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)
-3. [Why people don't use RSS readers](https://dynomight.net/feed-readers/)
-4. [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)
-5. [I want my MTV Rewind](https://wantmymtv.org/)
-6. [Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community)
-7. [Open Source Is Broken](https://kerrick.blog/articles/2026/open-source-is-broken/)
-8. [Running neural nets in Super Mario Bros. via arbitrary code execution](https://echo.ls/smb1-ace/)
+1. [A rare look inside the shuttered San Francisco Centre mall](https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/)
+2. [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
+3. [OpenRouter for Uncensored Models](https://openuncensored.com)
+4. [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+5. [Humane](https://www.yanirnulman.com/humane)
+6. [The future of electronics is European: A sovereign factory in Hamburg [video]](https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg)
+7. [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)
+8. [Inference Cooperative](https://inference.coop/)
 
 ## TechCrunch
 
-1. [Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
-2. [Tired of doomscrolling? Try these apps instead](https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/)
-3. [Elizabeth Holmes has a new legal team](https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/)
-4. [Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
-5. [Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/)
+1. [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
+2. [Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+3. [Megaspeed now faces criminal charges in Singapore](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)
+4. [When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
+5. [Talk softly and carry a smart ring? Six dictation gadgets for the new year](https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/)
 
 ## The Verge
 
-1. [The latest Yoto Mini is my kid’s favorite (and only) gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on)
-2. [How China’s EVs became an existential threat to the US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit)
-3. [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)
-4. [Europe finally builds world-class EVs — but will Americans pay the price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)
-5. [I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)
+1. [The Apple Watch Series 12 is back to its best price ahead of the new year](https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale)
+2. [Springer Nature’s websites have been offline for days after a cyberattack](https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack)
+3. [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
+4. [With the Echo Show 16, Amazon finally put a computer in my kitchen](https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display)
+5. [I’m ready to hand my inbox over to AI](https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents)
 
 ## Ars Technica
 
-1. [My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to](https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/)
-2. [Celebrate nature's wild and wacky creatures with Animal Oddballs](https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/)
-3. [A spacecraft looked back at Earth to see how to spot oceans on exoplanets](https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/)
-4. [The best tech of 2026 wasn't the stuff companies wanted me to buy](https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/)
-5. [We made some big predictions for 2026 in spaceflight. How did we do?](https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/)
+1. [Trump's attempts to prop up coal aren't working](https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/)
+2. [Scientists turned fish cells into lasers](https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/)
+3. [Why zombie-ant corpses linger longer](https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/)
+4. [Big scientific publisher down for five days due to cybersecurity incident](https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/)
+5. [Pigeons in mo-cap gear show how attention spreads predator alerts](https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/)
 
 ## GitHub Blog
 
-1. [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
-2. [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/)
-3. [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/)
-4. [Adding custom CodeQL queries to Code Scanning](https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/)
+1. [Re-architecting GitHub’s DNS: Building a simpler, more resilient stack](https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/)
+2. [What if your data analytics agent can learn in between requests?](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
+3. [Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/)
+4. [These are the Copilot skills GitHub employees use every day](https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/)
 
 ---
 
@@ -116,6 +116,7 @@
 
 ## 历史归档
 
+- [2026-12-29](reports/2026-12-29.md)
 - [2026-12-28](reports/2026-12-28.md)
 - [2026-12-27](reports/2026-12-27.md)
 - [2026-12-26](reports/2026-12-26.md)
@@ -145,7 +146,6 @@
 - [2026-11-30](reports/2026-11-30.md)
 - [2026-11-29](reports/2026-11-29.md)
 - [2026-11-28](reports/2026-11-28.md)
-- [2026-11-27](reports/2026-11-27.md)
 
 ## 快速开始
 

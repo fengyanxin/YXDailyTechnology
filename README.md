@@ -5,77 +5,90 @@
 ## 今日日报
 
 
-> 自动生成于 2026-12-31 11:40 (北京时间)
+> 自动生成于 2027-01-01 11:45 (北京时间)
 
 ## IT之家
 
-1. [何志奇回忆比亚迪造跑车十七年：从 S8 到腾势 Z，中间没什么捷径](https://www.ithome.com/1/050/181.htm)
-2. [2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究](https://www.ithome.com/1/050/180.htm)
-3. [曝某厂“中杯 / 大杯 / 大大杯”红色版明年春节前上线，网友猜测小米 18 系列](https://www.ithome.com/1/050/178.htm)
-4. [红金贺新春：XBOX 无线控制器 - 金焰之耀特别版国行预售，558 元](https://www.ithome.com/1/050/177.htm)
-5. [RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能](https://www.ithome.com/1/050/175.htm)
-6. [富士通未来五财年向量子计算投资 3000 亿日元，目标 2030 年后实现业务盈利](https://www.ithome.com/1/050/174.htm)
-7. [摩尔线程 MTT S180 发布：96GB 显存 + 首款国产硬件光追，支持千亿模型本地推理](https://www.ithome.com/1/050/170.htm)
-8. [儿童手表不得设置开屏广告、不同品牌可互加好友，新国标明日起实施](https://www.ithome.com/1/050/161.htm)
-9. [高速电子收费车道配套新标准发布：细分 ETC 与混合车道，明年 6 月 1 日起实施](https://www.ithome.com/1/050/156.htm)
-10. [AI 数据中心用电激增，美国下令多座老旧燃煤电厂做好“延迟退休”准备](https://www.ithome.com/1/050/154.htm)
+1. [比亚迪电子执行董事江向荣被刑事拘留](https://www.ithome.com/1/050/724.htm)
+2. [盖世小鸡公布 Project Tarantula 2 概念项目：模块化手柄，预计 2028 年落地](https://www.ithome.com/1/050/722.htm)
+3. [2026 年全年及 12 月汽车销量 / 交付汇总：长安启源突破 50 万辆，上汽乘用车超 123.9 万辆（实时更新）](https://www.ithome.com/1/050/695.htm)
+4. [马斯克不再独舞：美国批准第二座太空数据中心，英伟达押注、最多 8.8 万颗 AI 算力卫星](https://www.ithome.com/1/050/721.htm)
+5. [长安启源 2026 年全球销量超 50 万辆，Q05 突破 25 万辆](https://www.ithome.com/1/050/720.htm)
+6. [挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿](https://www.ithome.com/1/050/719.htm)
+7. [东风本田 2026 年累计销量超 22 万辆，12 月销量 19851 辆环比增长 49.8%](https://www.ithome.com/1/050/718.htm)
+8. [Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护](https://www.ithome.com/1/050/716.htm)
+9. [政府补贴 500 元：iPhone 18 Pro Max 手机新年 10999 → 10099 元直降 900 元](https://www.ithome.com/1/050/715.htm)
+10. [上汽乘用车 2026 年销量超 123.9 万辆同比增长近 40%，MG 中国大陆市场正式停产燃油车](https://www.ithome.com/1/050/714.htm)
+
+## 少数派
+
+1. [新玩意 258｜少数派的编辑们最近买了啥？](https://sspai.com/post/122084)
+2. [告别 2026，用这些数据回顾这一年](https://sspai.com/post/121840)
+3. [城市漫游指南：在神户、在山与海之间散步](https://sspai.com/post/121822)
+4. [派早报：阿里巴巴推出 Qwen 系列新款模型等](https://sspai.com/post/121983)
+5. [抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道](https://sspai.com/post/121517)
+6. [看什么·特别篇 | 为你的 2026 年度最佳颁个奖](https://sspai.com/post/121770)
+7. [《明日公园·少数派播客》特辑已经上线，欢迎订阅](https://sspai.com/post/121876)
+8. [App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标](https://sspai.com/post/121562)
+9. [派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等](https://sspai.com/post/121914)
+10. [社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单](https://sspai.com/post/121846)
 
 ## 爱范儿
 
-1. [影石的第一台微单来了，它能成为中国的富士理光吗？](https://www.ifanr.com/1705584?utm_source=rss&utm_medium=rss&utm_campaign)
-2. [2027 汽车国补全解读！最高补 2 万元，第一次买车也能享受](https://www.ifanr.com/1705562?utm_source=rss&utm_medium=rss&utm_campaign)
-3. [比亚迪给 300 万车主免单，但智驾「按月收费」才是更健康的生意](https://www.ifanr.com/1705551?utm_source=rss&utm_medium=rss&utm_campaign)
-4. [早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可](https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign)
-5. [生活没有那么多大事，但每一件小事都值得好好拍](https://www.ifanr.com/1705455?utm_source=rss&utm_medium=rss&utm_campaign)
-6. [边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5](https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign)
-7. [「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级](https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign)
-8. [真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾](https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign)
-9. [早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体](https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign)
-10. [2027 国补最全解读：买手机的抓紧，买车的再等等！](https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign)
+1. [早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝](https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign)
+2. [刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖](https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign)
+3. [实测微信云备份：128GB iPhone 有救了？ | 附微信瘦身指南](https://www.ifanr.com/1705951?utm_source=rss&utm_medium=rss&utm_campaign)
+4. [AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里](https://www.ifanr.com/1706048?utm_source=rss&utm_medium=rss&utm_campaign)
+5. [荷兰拒绝 AI 眼镜](https://www.ifanr.com/1706014?utm_source=rss&utm_medium=rss&utm_campaign)
+6. [实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod](https://www.ifanr.com/1705974?utm_source=rss&utm_medium=rss&utm_campaign)
+7. [天价「泡水事故车」！舒马赫亲选的 32 岁绝版布加迪即将上拍，估价超 5000 万](https://www.ifanr.com/1705841?utm_source=rss&utm_medium=rss&utm_campaign)
+8. [实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画](https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign)
+9. [2027 年，这可能是你最该为 iPhone 做的第一件事](https://www.ifanr.com/1705642?utm_source=rss&utm_medium=rss&utm_campaign)
+10. [影石的第一台微单来了，它能成为中国的富士理光吗？](https://www.ifanr.com/1705584?utm_source=rss&utm_medium=rss&utm_campaign)
 
 ## V2EX 热议
 
-1. [小孩和谁姓的问题](https://www.v2ex.com/t/1268790) 「生活」 — 💬 294
-2. [分享点好消息：要涨工资了！](https://www.v2ex.com/t/1268757) 「职场话题」 — 💬 179
-3. [应该怎么样和低认知父母相处？](https://www.v2ex.com/t/1268918) 「生活」 — 💬 133
-4. [[送终身 License] 支持语音输入和实时字幕的 Mac 翻译工作台，主要不想用沉浸式翻译了](https://www.v2ex.com/t/1268781) 「分享创造」 — 💬 71
-5. [北漂十年，回到东北，又离开东北。如今想在烟台安个家，我的生母却给我讲了一番道理 [ai 润色、 你们会加杠杆买房子么？]](https://www.v2ex.com/t/1268742) 「生活」 — 💬 65
-6. [尼玛 地铁上有人看 H 片......](https://www.v2ex.com/t/1268951) 「职场话题」 — 💬 62
+1. [怎么追一个刚失恋的女生 or 能去追吗？](https://www.v2ex.com/t/1269072) 「情感问题」 — 💬 78
+2. [你是啥时候开始第一次接触成人站的?](https://www.v2ex.com/t/1269062) 「问与答」 — 💬 59
+3. [2027 年大家都准备订阅哪个 AI 套餐？先说我自己，比较穷，只能在 20 美元的档位里选。目前用 ChatGPT Plus，2027 年准备换成 Google AI Pro。](https://www.v2ex.com/t/1269061) 「程序员」 — 💬 52
+4. [思考下职工医保个人账户存在的意义？](https://www.v2ex.com/t/1269030) 「生活」 — 💬 37
+5. [总成为被排挤的人](https://www.v2ex.com/t/1269151) 「生活」 — 💬 32
+6. [听说现在 chatgpt 代充风控了](https://www.v2ex.com/t/1269021) 「推广」 — 💬 26
 
 ## Hacker News
 
-1. [Computer, Please](https://computerplease.dev/)
-2. [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/)
-3. [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
-4. [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
-5. [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
-6. [When models prefer what humans strongly reject: Revision in open-ended domains](https://arxiv.org/abs/2612.40127)
-7. [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
-8. [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+1. [Bingo 2027](https://fi-le.net/bingo/)
+2. [Tell HN: Today I have some hope about programming](https://news.ycombinator.com/item?id=51142125)
+3. [Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks](https://pathguided.com/reports/workhorses)
+4. [Chat titles and location data erroneously shared with fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)
+5. [Interesting Research from 1926](https://bcmullins.github.io/research-from-1926/)
+6. [From Requests to Programs: Agent-Aware Scheduling in vLLM-Router](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)
+7. [Open Game Master – Self Hosted D&D Server with AI DM](https://opengamemaster.com/)
+8. [AI isn't out of control. Its CEOs are](https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are)
 
 ## TechCrunch
 
-1. [Is Kalshi stacked against the little guy?](https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/)
-2. [The worst hacks, breaches, and cyberattacks of 2026](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
-3. [Geothermal promises to start reshaping the grid in 2027](https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/)
-4. [Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare](https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/)
-5. [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)
+1. [The government squeezes in one more startup stake before 2027](https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/)
+2. [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+3. [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
+4. [Elizabeth Holmes heads into 2027 still fighting her conviction](https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/)
+5. [The next wave of fusion power startups promises to do it cheaper and faster](https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/)
 
 ## The Verge
 
-1. [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)
-2. [Trump signs ban on prediction market gambling involving war and death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law)
-3. [Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement)
-4. [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)
-5. [SwitchBot’s new AI Art Frame made me rethink color E Ink](https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on)
+1. [What made California storms bad enough to postpone the Rose Parade](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year)
+2. [2026: a year in art on The Verge](https://www.theverge.com/tech/1063368/art-2026-best)
+3. [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)
+4. [Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas](https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas)
+5. [The EPA won’t pull the plug on its online archive just yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)
 
 ## Ars Technica
 
-1. [Do drummers face higher death risk? An analysis of the Spinal Tap curse](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/)
-2. [The Trump Administration doesn't have a science policy; it has four](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/)
-3. [Customers paid the price for smart gadget companies’ growing pains in 2026](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/)
-4. [Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.](https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/)
-5. [Politics overrules personal experience: partisanship and antidepressants](https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/)
+1. [Amazon's “indigenous breads,” thought to be a fungus, were actually bread](https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/)
+2. [The best cars Ars Technica drove in 2026](https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/)
+3. [Do drummers face higher death risk? An analysis of the Spinal Tap curse](https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/)
+4. [The Trump Administration doesn't have a science policy; it has four](https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/)
+5. [Customers paid the price for smart gadget companies’ growing pains in 2026](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/)
 
 ## GitHub Blog
 
@@ -90,6 +103,7 @@
 
 ## 历史归档
 
+- [2027-01-01](reports/2027-01-01.md)
 - [2026-12-31](reports/2026-12-31.md)
 - [2026-12-30](reports/2026-12-30.md)
 - [2026-12-29](reports/2026-12-29.md)
@@ -119,7 +133,6 @@
 - [2026-12-04](reports/2026-12-04.md)
 - [2026-12-03](reports/2026-12-03.md)
 - [2026-12-01](reports/2026-12-01.md)
-- [2026-11-30](reports/2026-11-30.md)
 
 ## 快速开始
 
